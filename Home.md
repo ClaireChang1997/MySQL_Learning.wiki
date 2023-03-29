@@ -135,12 +135,22 @@ SELECT * FROM `student`;
 
 ![image](https://user-images.githubusercontent.com/48508770/228540275-38d8a896-eafb-477e-929c-2e07ecea0d2b.png)
 
+## 修改資料
+
+![image](https://user-images.githubusercontent.com/48508770/228541383-d2ea390a-47ec-45c8-af40-a91201d734cd.png)
+
+## 刪除資料
+
+![image](https://user-images.githubusercontent.com/48508770/228541599-b326e7d3-1a4c-408c-b687-f1d813866618.png)
+
+## 取得/搜尋 資料
+
+![image](https://user-images.githubusercontent.com/48508770/228541805-3e361e0b-5b5e-4b1d-aebf-e559d02ba37f.png)
 
 
+***
 
-
-
-
+# MySQL 進階語法
 
 
 
